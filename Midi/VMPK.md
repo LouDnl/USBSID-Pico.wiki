@@ -6,7 +6,7 @@ Virtual MIDI Piano Keyboard is a MIDI events generator and receiver. It doesn't 
 ## Custom instruments file
 In VMPK you can use a custom instruments file. Below are the contents of my personal `custom.ins` that I use to test USBSID-Pico with VMPK.  
 You can load this file on the `Behaviour` tab in the `Edit -> Preferences` menu.  
-![vmpk](assets/vmpk-instruments-file.png)
+![vmpk](assets/vmpk-instruments-file.png)  
 Be sure to copy the contents below into a new file and save it as `somename.ins`.  
 ```ini
   ; ----------------------------------------------------------------------
